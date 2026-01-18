@@ -1,0 +1,14 @@
+.git
+.github
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+web/
+node_modules/
+npm-debug.log
+dist/
+build/
+
